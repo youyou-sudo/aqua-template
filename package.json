@@ -1,0 +1,26 @@
+{
+  "name": "aqua",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "docker": "turbo docker",
+    "ui": "bun --filter @shadcn/ui ui"
+  },
+  "devDependencies": {
+    "config": "workspace:*",
+    "turbo": "^2.5.6",
+    "typescript": "^5",
+    "@types/bun": "^1.2.21"
+  },
+  "packageManager": "bun@1.2.21",
+  "workspaces": ["./apps/*", "./packages/*"],
+  "trustedDependencies": ["@tailwindcss/oxide", "protobufjs"],
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "next-runtime-env": "^3.3.0"
+  }
+}
