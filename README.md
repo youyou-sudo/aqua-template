@@ -10,3 +10,9 @@ Ready to deploy template Elysia-Next-shadcn Bun turborepo:
 - Full path alias w/ Eden Treaty
 - Docker
 - ShadcnUi
+
+Shadcn package installation
+
+```
+bun ui add [COMPONENT]
+```
